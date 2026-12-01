@@ -265,14 +265,20 @@ return {
 		"stevearc/conform.nvim",
 		cmd = "ConformInfo",
 		keys = {
-			{
+            {
 				"<leader>f",
 				function()
-					require("conform").format({ async = false, lsp_format = "fallback" })
+					require("conform").format({ async = false, lsp_format = "fallback" }, function(err)
+						if not err and vim.api.nvim_get_mode().mode:match("^[vV]") then
+							local esc = vim.api.nvim_replace_termcodes("<Esc>", true, false, true)
+							vim.api.nvim_feedkeys(esc, "n", false)
+						end
+					end)
 				end,
-				desc = "Format buffer",
+				mode = { "n", "x" },
+				desc = "Format buffer or selection",
 			},
-		},
+        },
 		opts = {
 			formatters_by_ft = {
 				lua = { "stylua" },
