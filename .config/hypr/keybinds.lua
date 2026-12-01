@@ -15,6 +15,14 @@ hl.bind(mainMod .. " + V",              hl.dsp.window.float({ action = "toggle" 
 hl.bind(mainMod .. " + SPACE",          hl.dsp.exec_cmd(programs.menu))
 -- hl.bind(mainMod .. " + P",           hl.dsp.window.pseudo())            -- dwindle
 -- hl.bind(mainMod .. " + J",           hl.dsp.layout("togglesplit"))      -- dwindle
+hl.bind(mainMod .. " + CTRL + H", function()
+    hl.monitor({ output = "DP-1", mode = "2560x1440@240", position = "2560x0", scale = 1, bitdepth = 10, cm = "hdr", sdrbrightness = 1.0, vrr = 2 })
+    hl.monitor({ output = "HDMI-A-1", mode = "3840x2160@60", position = "5120x0", scale = 2, bitdepth = 10, cm = "hdr", sdrbrightness = 1.0, vrr = 2 })
+end)
+hl.bind(mainMod .. " + ALT + H", function()
+    hl.monitor({ output = "DP-1", mode = "2560x1440@240", position = "2560x0", scale = 1, bitdepth = 10, cm = "auto", sdrbrightness = 1.0, vrr = 2 })
+    hl.monitor({ output = "HDMI-A-1", mode = "3840x2160@60", position = "5120x0", scale = 2, bitdepth = 10, cm = "auto", sdrbrightness = 1.0, vrr = 2 })
+end)
 
 -- Move focus with mainMod + vim motion keys
 hl.bind(mainMod .. " + H", hl.dsp.focus({ direction = "left" }))
