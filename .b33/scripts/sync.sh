@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/bin/bash
 
 if [[ ! -d ".b33"  ||
       ! -d ".git"  || 
