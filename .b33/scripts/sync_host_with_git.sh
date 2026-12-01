@@ -26,8 +26,8 @@ if [[ $contiune_flag = "y" || $contiune_flag = "Y" ]]; then
     for f in "${sync_list[@]}"
     do
         f_home=$(printf "$HOME/%s" "$f")
-        echo "$f_home -- $f"
-        cp -r "$(printf "$HOME/%s" "$f")" "$f"
+        echo "$f -- $f_home "
+        cp "$f" "$(printf "$HOME/%s" "$f")"
     done
     
     echo Synced
