@@ -153,6 +153,16 @@ return {
 					},
 				},
 
+                jdtls = {
+					settings = {
+						java = {
+							inlayHints = {
+								parameterNames = { enabled = "all" }, -- "none" | "literals" | "all"
+							},
+						},
+					},
+				},
+
 				ts_ls = {
 					settings = {
 						typescript = { inlayHints = ts_hints },
