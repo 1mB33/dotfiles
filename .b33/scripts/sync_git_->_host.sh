@@ -10,6 +10,9 @@ fi
 echo Syncing...
 sync_list=()
 
+echo Syncing github repo...
+git pull
+
 echo Gathering...
 # mapfile file_list < <(find . -not -path "*git*")
 sync_list=()

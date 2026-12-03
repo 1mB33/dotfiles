@@ -5,6 +5,7 @@ export DOTNET_ROOT=$HOME/.dotnet
 export PATH=$HOME/.dotnet:$HOME/.dotnet/tools:$PATH
 export PATH=$HOME/.local/bin:$PATH
 export PATH=$HOME/.b33/scripts:$PATH
+export PATH=$HOME/.cargo/bin:$PATH
 export EDITOR=nvim
 export FILE_EXPLORER=yazi
 export CALENDAR=calcurse
