@@ -114,8 +114,9 @@ hl.config({
 
 hl.config({
     input = {
-        kb_layout = "us",
-        kb_variant = "dvp",
+        kb_layout = "us,us,pl",
+        kb_variant = ",dvp,",
+        resolve_binds_by_sym = 1,
 
         follow_mouse = 1,
         accel_profile = "flat",
