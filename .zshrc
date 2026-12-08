@@ -52,6 +52,7 @@ alias spotifytui="~/.cargo/bin/spotify_player --config-folder ~/.config/spotify-
 alias explore="$FILE_EXPLORER"
 alias tkill="tmux kill-session"
 alias calendar="$CALENDAR"
+alias fastfetch="fastfetch -l uwuntu"
 
 
 function ex() {

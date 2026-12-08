@@ -22,6 +22,8 @@ done < <(find . -not -path '*git*' -type f -print0)
 
 echo "Syncing files from the list [ ${sync_list[*]} ]"
 echo
+echo The script is going to copy files from host to repository
+echo "HOST -> REPOSITORY"
 contiune_flag=
 read -r -p "Continue? [Y/n] " contiune_flag
 
