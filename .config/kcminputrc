@@ -1,0 +1,7 @@
+[Libinput][13853][256][Finalmouse UltralightX dongle Mouse]
+NaturalScroll=true
+PointerAccelerationProfile=1
+
+[Mouse]
+cursorSize=48
+cursorTheme=Kitty

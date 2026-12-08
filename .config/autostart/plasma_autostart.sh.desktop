@@ -1,0 +1,6 @@
+[Desktop Entry]
+Exec=/home/1mb33/.b33/scripts/plasma_autostart.sh
+Icon=text-x-shellscript
+Name=plasma_autostart.sh
+Type=Application
+X-KDE-AutostartScript=true

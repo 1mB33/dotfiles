@@ -1,0 +1,7 @@
+[Common]
+OutlineCloseButton=true
+RoundedCorners=false
+ShadowSize=ShadowVeryLarge
+
+[Windeco]
+TitleAlignment=AlignCenter
