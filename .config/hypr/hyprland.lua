@@ -17,6 +17,8 @@ hl.on("hyprland.start", function()
 
     -- Make the Wayland session visible to D-Bus services
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE")
+
+    hl.exec_cmd("hyprctl switchxkblayout all 1")
 end)
 
 -----------------------
